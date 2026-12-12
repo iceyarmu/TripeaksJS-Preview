@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100">
+  <defs>
+    <linearGradient id="foil" x2=".35" y2="1">
+      <stop stop-color="#fff9aa"/>
+      <stop offset=".42" stop-color="#ffdb24"/>
+      <stop offset="1" stop-color="#ef800e"/>
+    </linearGradient>
+    <path id="glint" d="M0-17C2-4 3-3 14 0 3 2 2 4 0 17-2 4-3 2-14 0-3-3-2-4 0-17Z"/>
+  </defs>
+  <g fill="url(#foil)">
+    <path d="M13 21l7-3 6 15-6 1zM107 12l10-7 4 6-11 6zM260 77l12-4 2 6-13 3z"/>
+    <path d="M77 68q8-9 18-9l-1 7q-8 0-13 7zM203 17q-2 11-10 18l8 2q7-6 10-17z"/>
+    <use href="#glint" transform="translate(53 43) rotate(10)"/>
+    <use href="#glint" transform="translate(158 57) scale(.6)"/>
+    <use href="#glint" transform="translate(239 48) rotate(12) scale(.84)"/>
+  </g>
+  <g fill="#fffbd3">
+    <use href="#glint" transform="translate(53 43) rotate(10) scale(.62)"/>
+    <use href="#glint" transform="translate(239 48) rotate(12) scale(.5)"/>
+    <circle cx="28" cy="74" r="2"/>
+    <circle cx="143" cy="28" r="2.4"/>
+    <circle cx="216" cy="80" r="2.5"/>
+  </g>
+</svg>
