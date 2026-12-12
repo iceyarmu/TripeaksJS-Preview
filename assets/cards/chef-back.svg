@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="154" height="232" viewBox="0 0 154 232">
+  <title>Chef's toque on blue enamel</title>
+  <defs>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#89a8d9"/>
+      <stop offset=".92" stop-color="#5678a9"/>
+      <stop offset="1" stop-color="#395788"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#f6f9ff"/>
+      <stop offset="1" stop-color="#eff4fc"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2="0" y2="1">
+      <stop stop-color="#11a4ef"/>
+      <stop offset=".44" stop-color="#0875d9"/>
+      <stop offset="1" stop-color="#0641ab"/>
+    </linearGradient>
+    <radialGradient id="glaze" cx=".42" cy=".26" r=".78">
+      <stop stop-color="#74faff" stop-opacity=".26"/>
+      <stop offset=".6" stop-color="#22bfff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#001e76" stop-opacity=".35"/>
+    </radialGradient>
+    <linearGradient id="bevel" x2="0" y2="1">
+      <stop stop-color="#95faff"/>
+      <stop offset=".48" stop-color="#3db9ff"/>
+      <stop offset="1" stop-color="#2389e9"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".25" y1="0" x2=".75" y2="1">
+      <stop stop-color="#fffbd2"/>
+      <stop offset=".24" stop-color="#ffe585"/>
+      <stop offset=".52" stop-color="#ffac32"/>
+      <stop offset=".75" stop-color="#ffef94"/>
+      <stop offset="1" stop-color="#ffa32e"/>
+    </linearGradient>
+    <radialGradient id="porcelain" cx=".45" cy=".28" r=".73">
+      <stop stop-color="#208fe9"/>
+      <stop offset=".7" stop-color="#064ab4"/>
+      <stop offset="1" stop-color="#042679"/>
+    </radialGradient>
+    <linearGradient id="linen" x2=".14" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".57" stop-color="#fbfeff"/>
+      <stop offset="1" stop-color="#c4e7ff"/>
+    </linearGradient>
+    <linearGradient id="cuff">
+      <stop stop-color="#a2cefa"/>
+      <stop offset=".19" stop-color="#f4fcff"/>
+      <stop offset=".52" stop-color="#fff"/>
+      <stop offset=".82" stop-color="#d9efff"/>
+      <stop offset="1" stop-color="#8bbdf9"/>
+    </linearGradient>
+
+    <!-- Offset the stars from the gold ornaments by half a tile. -->
+    <pattern id="diamonds" x="45" y="94" width="32" height="40" patternUnits="userSpaceOnUse">
+      <path d="M16 0 32 20 16 40 0 20Z" fill="#001f86" opacity=".15"/>
+      <path d="M0 0H16L0 20ZM32 40H16L32 20ZM32 0H16L32 20ZM0 40H16L0 20Z" fill="#8fe8ff" opacity=".05"/>
+      <path d="M16 0 32 20 16 40 0 20Z" fill="none" stroke="#adf3ff" stroke-opacity=".18" stroke-width=".7"/>
+      <path d="M16 17Q16.4 19.6 18.5 20Q16.4 20.4 16 23Q15.6 20.4 13.5 20Q15.6 19.6 16 17" fill="#98eaff" opacity=".45"/>
+    </pattern>
+    <g id="inlay">
+      <path d="M77 33C78.1 39 79.6 41 84 42C79.6 43 78.1 45 77 51C75.9 45 74.4 43 70 42C74.4 41 75.9 39 77 33Z"/>
+      <path id="sprig" d="M67 42Q57 39 43 42Q57 45 67 42ZM68 46Q62 46 59 51Q65 51 68 46Z"/>
+      <use xlink:href="#sprig" transform="translate(154 0) scale(-1 1)"/>
+      <circle cx="39" cy="42" r="1.4"/>
+      <circle cx="115" cy="42" r="1.4"/>
+    </g>
+    <g id="ornament">
+      <use xlink:href="#inlay" transform="translate(0 1.2)" fill="#003988"/>
+      <use xlink:href="#inlay" fill="url(#gold)"/>
+    </g>
+    <path id="toque" d="M56 129 55 123
+      C46 122 40 116 40 107C40 97 48 90 59 91
+      C62 83 69 79 77 79C86 79 93 84 95 91
+      C106 90 114 97 114 107C114 116 108 122 99 123
+      L98 129Q77 126 56 129Z"/>
+    <path id="band" d="M56 135Q56 132.5 59 132Q77 129.6 95 132Q98 132.5 98 135
+      V140Q98 143 95 143.5Q77 146.5 59 143.5Q56 143 56 140Z"/>
+  </defs>
+
+  <!-- The paper face sits above a narrow blue-grey lower edge. -->
+  <rect width="154" height="232" rx="18" fill="url(#edge)"/>
+  <rect x="1.5" y="1" width="151" height="228.5" rx="16.8" fill="#89a6c8"/>
+  <rect x="2.5" y="1.5" width="149" height="226" rx="16" fill="url(#paper)" stroke="#fff"/>
+  <rect x="11" y="12" width="132" height="204" rx="15" fill="#0750a4"/>
+  <rect x="12" y="13" width="130" height="201" rx="14" fill="url(#enamel)"/>
+  <rect x="12" y="13" width="130" height="201" rx="14" fill="url(#diamonds)"/>
+  <rect x="12" y="13" width="130" height="201" rx="14" fill="url(#glaze)"/>
+  <g fill="none">
+    <rect x="13" y="14" width="128" height="200" rx="13" stroke="url(#bevel)" stroke-width="2"/>
+    <rect x="18" y="19" width="118" height="190" rx="9" stroke="#c9f6ff"
+          stroke-opacity=".82" stroke-dasharray="3 3" stroke-linecap="round" stroke-width="1.2"/>
+  </g>
+  <use xlink:href="#ornament"/>
+  <use xlink:href="#ornament" transform="rotate(180 77 114)"/>
+
+  <g transform="translate(77 114)">
+    <circle cy="2" r="52" fill="#012a83" opacity=".6"/>
+    <circle r="51.5" fill="url(#bevel)" stroke="#054d9d"/>
+    <circle r="49" fill="url(#gold)" stroke="#073a85" stroke-width="1.5"/>
+    <circle r="45.5" fill="url(#porcelain)" stroke="#854313" stroke-width=".8"/>
+    <circle r="42.5" fill="none" stroke="#64cdff" stroke-opacity=".5"/>
+  </g>
+
+  <g stroke-linejoin="round">
+    <g fill="#002060" stroke="#002060" stroke-width="4" transform="translate(0 2)">
+      <use xlink:href="#toque"/>
+      <use xlink:href="#band"/>
+    </g>
+    <use xlink:href="#toque" fill="url(#linen)" stroke="#062e80" stroke-width="1.5"/>
+    <path fill="#8abcf1" d="M41 105Q43 118 58 119L60 127 56 128 55 122Q41 120 41 105Z
+      M113 105Q110 118 96 119L94 127 98 128 99 122Q113 120 113 105Z"/>
+    <path fill="#63a2e6" d="M59 90.5Q55 101 66 108Q58 99 64 85Q61 87 59 90.5Z
+      M95 90.6Q84 91 83 104Q86 92 104 93Q100 90 95 90.6Z"/>
+    <path fill="#97c8f8" d="M65 115Q70 119 70 127L66 128Q67 121 65 115Z
+      M89 115Q84 119 84 127L88 128Q87 121 89 115Z"/>
+    <use xlink:href="#band" fill="url(#cuff)" stroke="#052d7b" stroke-width="1.5"/>
+    <path d="M59 134Q77 131.6 95 134" stroke="#fff" fill="none" stroke-linecap="round" stroke-width="1.6"/>
+  </g>
+</svg>
