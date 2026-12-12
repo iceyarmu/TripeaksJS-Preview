@@ -9,11 +9,48 @@
     <style>
       html, body { margin: 0; height: 100%; background: #1b1410; overflow: hidden; }
       #app { width: 100%; height: 100%; }
+      #app canvas { display: block; }
+      #boot-error {
+        box-sizing: border-box;
+        width: min(24rem, 90vw);
+        padding: 1.5rem;
+        border: 1px solid #dba461;
+        border-radius: 1rem;
+        background: #392318;
+        color: #fff1d5;
+        text-align: center;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      #boot-error::backdrop { background: #1b1410ed; }
+      #boot-error h1 { margin: 0; font-size: 1.4rem; }
+      #boot-error button {
+        padding: .65rem 1.75rem;
+        border: 0;
+        border-radius: 2rem;
+        background: #ffcf70;
+        color: #392318;
+        font: inherit;
+        font-weight: bold;
+        cursor: pointer;
+      }
     </style>
-    <script type="module" crossorigin src="/TripeaksJS-Preview/assets/index-BCZzzN6E.js"></script>
+    <script>
+      // The entry module cannot report its own download failure.
+      window.addEventListener("error", (event) => {
+        if (event.target instanceof HTMLScriptElement && event.target.type === "module") {
+          document.getElementById("boot-error")?.showModal();
+        }
+      }, true);
+    </script>
+    <script type="module" crossorigin src="/TripeaksJS-Preview/assets/index-ewODgDZP.js"></script>
     <link rel="stylesheet" crossorigin href="/TripeaksJS-Preview/assets/index-CRQTsm-i.css">
   </head>
   <body>
     <div id="app"></div>
+    <dialog id="boot-error" aria-labelledby="boot-title" aria-describedby="boot-help" oncancel="event.preventDefault()">
+      <h1 id="boot-title">游戏加载失败</h1>
+      <p id="boot-help">请检查网络连接后重新加载。如果仍无法进入游戏，请尝试更新浏览器或开启硬件加速。</p>
+      <button type="button" onclick="location.reload()">重新加载</button>
+    </dialog>
   </body>
 </html>
