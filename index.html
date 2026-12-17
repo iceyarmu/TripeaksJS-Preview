@@ -2,14 +2,40 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1b1410" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <title>TripeaksJS</title>
     <link rel="icon" href="/TripeaksJS-Preview/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" href="/TripeaksJS-Preview/assets/cards/faces/spades-A.png" />
+    <link rel="icon" type="image/png" href="/TripeaksJS-Preview/icon.png" />
+    <link rel="apple-touch-icon" href="/TripeaksJS-Preview/icon.png" />
     <style>
-      html, body { margin: 0; height: 100%; background: #1b1410; overflow: hidden; }
-      #app { width: 100%; height: 100%; }
-      #app canvas { display: block; }
+      html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        height: 100dvh;
+        background: #1b1410;
+        overflow: hidden;
+        overscroll-behavior: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #app {
+        width: 100%;
+        height: 100%;
+        touch-action: none;
+      }
+      #app canvas {
+        display: block;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+      }
       #boot-error {
         box-sizing: border-box;
         width: min(24rem, 90vw);
@@ -24,6 +50,7 @@
       #boot-error::backdrop { background: #1b1410ed; }
       #boot-error h1 { margin: 0; font-size: 1.4rem; }
       #boot-error button {
+        min-height: 44px;
         padding: .65rem 1.75rem;
         border: 0;
         border-radius: 2rem;
@@ -32,6 +59,7 @@
         font: inherit;
         font-weight: bold;
         cursor: pointer;
+        touch-action: manipulation;
       }
     </style>
     <script>
@@ -42,8 +70,8 @@
         }
       }, true);
     </script>
-    <script type="module" crossorigin src="/TripeaksJS-Preview/assets/index-WyEnVc8W.js"></script>
-    <link rel="stylesheet" crossorigin href="/TripeaksJS-Preview/assets/index-CADcAQe4.css">
+    <script type="module" crossorigin src="/TripeaksJS-Preview/assets/index-enskYQeF.js"></script>
+    <link rel="stylesheet" crossorigin href="/TripeaksJS-Preview/assets/index-h5p8oBX0.css">
   </head>
   <body>
     <div id="app"></div>
